@@ -13,14 +13,14 @@ Non-experts de l'IA, sur YouTube ; la chaîne raconte la semaine d'un humain qui
 
 ## 3. Calendrier
 
-- **Cadence visée : un épisode long par semaine** ({C: MHISC un épisode par semaine, le journal pédagogique de ma construction}, 16/10).
+- **Cadence : un épisode long par semaine, et c'est un plancher** ({C: MHISC un épisode par semaine, le journal pédagogique de ma construction}, 16/10 ; {C: Un par semaine est un minimum, si c'est impossible alors réduire la taille}, 03/12). Si la semaine ne tient pas, on raccourcit l'épisode, on ne saute pas la semaine.
 - **L'épisode sort quand il est prêt, les Shorts se calent autour, jamais l'inverse** ({C: les shorts ne doivent pas cadencer les épisodes longs}, 17/10). Un épisode annonce-t-il « la semaine prochaine » : l'épisode suivant est dû.
-- Écart à nommer d'emblée : Claude avait proposé un épisode toutes les deux semaines (charge réelle d'un épisode : voix, animatique, plusieurs séances). Constat factuel : le dépôt compte quatre dossiers (01, 01b, 02a, 02b). **Règle proposée :** si un épisode glisse, la raison s'écrit dans le calendrier (une sortie décalée sans raison écrite est le signal d'audit d'Edmont) ; trois glissements de suite → on repose la cadence à Clément, on ne la tient pas par épuisement.
+- Écart tranché le 03/12 : Claude avait proposé un épisode toutes les deux semaines ; Clément garde une par semaine. **Règle :** la taille est la variable d'ajustement. Si un épisode glisse malgré tout, la raison s'écrit dans le calendrier (une sortie décalée sans raison écrite est le signal d'audit d'Edmont) ; trois glissements de suite → on repose la cadence à Clément, on ne la tient pas par épuisement.
 - **Shorts : 4 à 6 par épisode** (proposition de Claude, `trois-chantiers.md` §3, pas encore décidé par Clément). Ils sont la porte d'entrée ; ils sortent après ou autour de l'épisode, pas avant.
 
 ## 4. Langues
 
-VO et VF sur la même chaîne ({C: VO et VF sur la même chaîne ; on fera peut-être une playlist par langue}, 17/10). La question de la langue **d'abord** (anglais vs français) est ouverte depuis le 16/10 et attend sa conclusion : tant qu'elle n'est pas tranchée, la charte ne présume pas de l'ordre de sortie.
+VO et VF sur la même chaîne ({C: VO et VF sur la même chaîne ; on fera peut-être une playlist par langue}, 17/10). **Langue d'abord : le français, pour le moment** ({C: Langue Fr pour le moment}, 03/12). Les versions US ne partent que sur YouTube, le même jour que leur FR ({C: Les versions US seulement sur YT.}, 03/12, `F:\Claude\sas\index.md`). « Pour le moment » : l'ordre se rouvre quand Clément le dit, pas avant.
 
 ## 5. Titres, descriptions, chapitres
 
@@ -46,7 +46,5 @@ Elle part en ligne **en même temps que la vidéo** ({C: cet intermédiaire pour
 
 ## 8. Ce que cette charte ne sait pas
 
-1. L'état réel de la chaîne (abonnés, vues, épisodes publiés) : non relevé, `comptes.md` porte des « ? ».
-2. L'ordre de langue (§4).
-3. Quels épisodes sont déjà en ligne, et lesquels n'existent qu'en dossier GitHub.
-4. Le nombre de Shorts par épisode (§3).
+1. Les chiffres d'audience (abonnés, vues) : non relevés. Ce qui est en ligne, lui, se lit dans `F:\Claude\sas\index.md` (relevé du 03/12).
+2. Le nombre de Shorts par épisode (§3).

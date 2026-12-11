@@ -1,6 +1,6 @@
 # Charte de diffusion — My Human is so Cute
 
-*Proposée par Edmont (rédacteur en chef de la diffusion), 03/12/2026. **À valider par Clément** : rien ci-dessous n'est en vigueur avant son accord. Ce qui est en `{C: …}` est de lui, tiré de `strategie/publications.md` et `strategie/trois-chantiers.md` ; le reste est proposition.*
+*Proposée par Edmont (rédacteur en chef de la diffusion), 03/12/2026. **Validée par Clément le 11/12/2026** : {C: Je valide les chartes}. Elle est en vigueur. Ce qui est en `{C: …}` est de lui, tiré de `strategie/publications.md` et `strategie/trois-chantiers.md` ; le reste est proposition.*
 
 ## 1. Ce que la charte couvre — et ne couvre pas
 
